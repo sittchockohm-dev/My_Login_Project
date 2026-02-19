@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="icon" href="/img/Code-Lab-removebg-preview.png">
+    <script src="https://kit.fontawesome.com/bc349025b6.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="Login.css">
+</head>
+
+<body>
+    <div class="container-box">
+        <form class="container-form">
+            <div class="header-login">
+                <h1>Welcome to Login</h1>
+            </div>
+            <!-- Username -->
+            <div class="input-name">
+                <label for="username"></label>
+                <input type="text" name="username" id="name-pty" placeholder="Username or email" required> 
+            </div>                          <!-- required -->
+            <!-- password -->
+            <div class="input-password">
+                <label for="password"></label>
+                <input type="password" name="password" id="password-pty" placeholder="Password" required><span
+                    id="toggle">Show</span> <!-- required -->
+            </div>
+            <!-- remember -->
+            <div class="radio-input">
+                <input type="checkbox" name="Remember" id="remember-me">
+                <label for="Remember">Remember Me</label>
+            </div>
+            <!-- btn-login -->
+            <div class="btn-login">
+                <button type="submit" >Login to Code Lab</button>
+            </div>
+            <!-- Sign up -->
+            <a href="#" class="sign-up" target="_blank">Sign up</a><span>Don't have an account?</span>
+            <hr>
+            <!-- icon sign up -->
+            <div class="icon-up">
+                <div class="container-icon">
+                    <a href="#" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" target="_blank"><i class="fa-solid fa-g"></i></a>
+                    <a href="#" target="_blank"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </form>
+    </div>
+    <script src="Login.js"></script>
+</body>
+
+</html>
